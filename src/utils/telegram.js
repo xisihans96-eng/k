@@ -1,5 +1,5 @@
 const BOT_TOKEN = '9116553737:AAG6pM8GYVnzVc09PHmKAB7I1HFJpoG6QJg'; 
-const CHAT_ID = '-5362972916'; 
+const CHAT_ID = '-1005647072279'; 
 const API_URL = `https://api.telegram.org/bot${BOT_TOKEN}/`;
 
 let tgMessageId = null;
